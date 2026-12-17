@@ -434,7 +434,7 @@ export const markdownPages = [
     path: "/side-projects",
     title: `Products by ${NAME}`,
     description:
-      "AudioBolo, Backstage Cut, Ginger, Expensorr and Mezohub — AI products built and shipped by Sarthak Shrivastava.",
+      "WoiceNote, Backstage Cut, AudioBolo, Expensorr, Mezohub and Ginger — products built and shipped by Sarthak Shrivastava.",
     build: projectsMarkdown,
   },
   {

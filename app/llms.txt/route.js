@@ -52,7 +52,7 @@ ${section("Key facts", [
   `- Reach: ${subscribers} YouTube subscribers, 100K+ Udemy students, 3,000+ positive course reviews`,
   "- Based in: India — works with teams remotely worldwide",
   "- Hosts: the Laravel India Podcast",
-  "- Products: AudioBolo, Backstage Cut, Ginger, Expensorr, Mezohub",
+  "- Products: WoiceNote, Backstage Cut, AudioBolo, Expensorr, Mezohub, Ginger",
   `- Contact: ${EMAIL} — book a call at ${BOOKING_URL}`,
 ])}
 

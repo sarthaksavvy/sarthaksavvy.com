@@ -27,9 +27,9 @@ import { getSubscriberCount } from "../../lib/youtube";
 import { EMAIL } from "../content/profile";
 
 const DESCRIPTION =
-  "AI apps built by AI consultant Sarthak Shrivastava — an AI voice-to-text " +
-  "tool, a Premiere Pro AI extension, an expense tracker and a LinkedIn AI " +
-  "assistant.";
+  "Products built by AI consultant Sarthak Shrivastava — WoiceNote for " +
+  "WhatsApp Business, Backstage Cut for Premiere Pro, AudioBolo for macOS, " +
+  "Expensorr, Mezohub and Ginger.";
 
 export const metadata = pageMetadata({
   title: "Products by Sarthak Shrivastava — AI Apps & Tools",

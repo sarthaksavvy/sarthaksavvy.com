@@ -10,6 +10,27 @@
 
 export const PROJECTS = [
   {
+    id: 6,
+    name: "WoiceNote",
+    tagline: "WhatsApp Business inbox, broadcasts and chatbots",
+    description:
+      "A WhatsApp Business platform built on Meta's official Cloud API — send broadcasts, reply from a shared team inbox, and automate answers with chatbots, with 0% markup on Meta fees.",
+    summary:
+      "WoiceNote is a WhatsApp Business messaging platform built by Sarthak Shrivastava on Meta's official Cloud API. It provides a shared team inbox, broadcast campaigns with delivery and read tracking, visual branching chatbots, drip sequences, WhatsApp Flows, and a REST API with webhooks — with 0% markup on Meta's per-message fees.",
+    image: "/images/projects/woicenote.png",
+    link: "https://woicenote.com",
+    projectLink: "/side-projects/woicenote",
+    tags: ["WhatsApp API", "SaaS", "Automation"],
+    category: "BusinessApplication",
+    platform: "Web, WhatsApp Business Cloud API",
+    features: [
+      "WhatsApp broadcasts & campaigns with delivery and read tracking",
+      "Shared team inbox on one official WhatsApp Business number",
+      "Visual chatbots, keyword auto-replies & AI-assisted answers",
+      "Public REST API, webhooks & 0% markup on Meta message fees",
+    ],
+  },
+  {
     id: 4,
     name: "Backstage Cut",
     tagline: "AI extension for Adobe Premiere Pro",

@@ -24,6 +24,12 @@ export const ogImages = {
     height: 1200,
     alt: "Laravel India Podcast cover art",
   },
+  woicenote: {
+    url: "/images/projects/woicenote.png",
+    width: 1200,
+    height: 630,
+    alt: "WoiceNote, a WhatsApp Business inbox, broadcasts and chatbots platform",
+  },
   audiobolo: {
     url: "/images/projects/audiobolo.png",
     width: 1200,

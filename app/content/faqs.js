@@ -180,7 +180,12 @@ export function buildFaqGroups(subscribers = FALLBACK_SUBSCRIBERS) {
         {
           question: "What products has Sarthak Shrivastava built?",
           answer:
-            "Sarthak Shrivastava has built AudioBolo, an AI voice-to-text app for macOS; Backstage Cut, an AI extension for Adobe Premiere Pro; Ginger, a LinkedIn AI assistant for Chrome; Expensorr, an expense tracking app for iOS and Android; and Mezohub, a collaboration platform for developers, designers and entrepreneurs.",
+            "Sarthak Shrivastava has built WoiceNote, a WhatsApp Business inbox, broadcasts and chatbots platform; Backstage Cut, an AI extension for Adobe Premiere Pro; AudioBolo, an AI voice-to-text app for macOS; Expensorr, an expense tracking app for iOS and Android; Mezohub, a collaboration platform for developers, designers and entrepreneurs; and Ginger, a LinkedIn AI assistant for Chrome.",
+        },
+        {
+          question: "What is WoiceNote?",
+          answer:
+            "WoiceNote is a WhatsApp Business messaging platform built by Sarthak Shrivastava on Meta's official Cloud API. It includes WhatsApp broadcasts with delivery and read tracking, a shared team inbox, visual branching chatbots, drip sequences, WhatsApp Flows, and a public REST API with webhooks — with a free forever plan and 0% markup on Meta's per-message fees.",
         },
         {
           question: "What is AudioBolo?",

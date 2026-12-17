@@ -58,7 +58,7 @@ const directions = [
     href: "/side-projects",
     label: "Products he has shipped",
     description:
-      "AudioBolo, Backstage Cut, Ginger, Expensorr and Mezohub — built end to end, all live.",
+      "WoiceNote, Backstage Cut, AudioBolo, Expensorr, Mezohub and Ginger — built end to end, all live.",
   },
   {
     href: "/training",
